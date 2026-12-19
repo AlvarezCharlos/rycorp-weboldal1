@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="RyCorp. – Csomagszállítás a WestMTA világában.">
+  <title>RyCorp. | Csomagszállítás</title>
+  <style>
+    :root{--bg:#071426;--panel:#0d2038;--panel2:#102944;--blue:#2788f5;--cyan:#76c5ff;--white:#f4f8ff;--muted:#a9bad0;--line:rgba(160,198,235,.16)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,20,38,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:1.35rem;font-weight:900;letter-spacing:.08em}.brand span{color:var(--cyan)}
+    nav{display:flex;gap:25px;color:var(--muted);font-size:.92rem}nav a:hover{color:white}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:10px;background:linear-gradient(135deg,#2788f5,#1762c5);color:white;font-weight:750;border:1px solid rgba(255,255,255,.13);box-shadow:0 10px 28px rgba(27,113,218,.22);transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:rgba(255,255,255,.04);box-shadow:none;border:1px solid var(--line)}
+    .hero{position:relative;overflow:hidden;padding:100px 0 92px;background:radial-gradient(ellipse at 78% 35%,rgba(39,136,245,.23),transparent 40%),linear-gradient(115deg,#071426 30%,#0a1e36)}
+    .hero:after{content:"";position:absolute;width:470px;height:470px;right:-110px;top:10px;border:1px solid rgba(118,197,255,.13);border-radius:50%;box-shadow:0 0 0 45px rgba(118,197,255,.025),0 0 0 90px rgba(118,197,255,.02)}
+    .hero-inner{position:relative;z-index:1;max-width:730px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:#61d4a5;box-shadow:0 0 12px #61d4a5}
+    h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.055em;margin:22px 0}h1 em{font-style:normal;color:var(--cyan)}
+    .lead{max-width:590px;color:var(--muted);font-size:1.12rem;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-note{margin-top:54px;display:flex;gap:30px;flex-wrap:wrap;color:var(--muted);font-size:.86rem}.hero-note b{display:block;color:white;font-size:1rem}
+    section{padding:82px 0}.section-head{max-width:650px;margin-bottom:34px}.kicker{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.035em;margin:10px 0 13px}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(155deg,var(--panel),#0a1a2e);border:1px solid var(--line);border-radius:17px;padding:25px;min-height:190px}
+    .icon{width:46px;height:46px;border-radius:13px;background:rgba(39,136,245,.15);display:grid;place-items:center;color:var(--cyan);font-size:1.35rem;margin-bottom:19px}
+    .card h3{margin:0 0 7px;font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.93rem}
+    .price{font-size:1.5rem;font-weight:850;margin:15px 0 3px;color:var(--cyan)}.small{font-size:.8rem;color:var(--muted)}
+    .fleet-card{min-height:210px;position:relative;overflow:hidden}.fleet-card:after{content:"";position:absolute;width:150px;height:90px;right:-20px;bottom:-22px;border:1px solid rgba(118,197,255,.22);border-radius:50%;transform:rotate(-18deg)}
+    .tag{display:inline-block;margin-top:14px;padding:5px 9px;border-radius:99px;background:rgba(39,136,245,.12);color:var(--cyan);font-size:.75rem;font-weight:700}
+    .band{background:linear-gradient(115deg,#0d2b4d,#0c1e35);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .career{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.career-box{padding:28px;border-radius:18px;background:rgba(5,16,30,.45);border:1px solid var(--line)}
+    .career-box ul{padding-left:19px;color:var(--muted)}.career-box li{margin:8px 0}
+    footer{padding:30px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:23px}
+    .notice{font-size:.82rem;color:#91a9c4;margin-top:16px}
+    @media(max-width:760px){nav{display:none}.grid{grid-template-columns:1fr}.career{grid-template-columns:1fr}.hero{padding:75px 0}.hero-note{gap:18px}section{padding:65px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top">RY<span>CORP.</span></a>
+  <nav aria-label="Fő navigáció"><a href="#szolgaltatasok">Szolgáltatások</a><a href="#arak">Árlista</a><a href="#flotta">Járműpark</a><a href="#karrier">Karrier</a></nav>
+  <a class="btn" href="#kapcsolat">Kapcsolat <span>↗</span></a>
+</div></header>
+<main id="top">
+  <div class="hero"><div class="wrap"><div class="hero-inner">
+    <div class="eyebrow"><span class="dot"></span> WestMTA · Csomagszállítás</div>
+    <h1>Megbízható kézbesítés.<br><em>RyCorp.</em> módra.</h1>
+    <p class="lead">Csomagszállítás, amelyre számíthatsz. Ismerd meg a RyCorp. szolgáltatásait, járműparkját és csatlakozz csapatunkhoz a WestMTA világában!</p>
+    <div class="actions"><a class="btn" href="#szolgaltatasok">Szolgáltatásaink ↓</a><a class="btn ghost" href="#karrier">Csatlakozom a csapathoz</a></div>
+    <div class="hero-note"><div><b>Gyors</b>Rugalmas ügyintézés</div><div><b>Megbízható</b>Figyelmes kézbesítés</div><div><b>WestMTA</b>Roleplay vállalkozás</div></div>
+  </div></div></div>
+
+  <section id="szolgaltatasok"><div class="wrap">
+    <div class="section-head"><div class="kicker">Amit kínálunk</div><h2>Szállítás egyszerűen.</h2><p>A RyCorp. célja, hogy a WestMTA játékosainak gördülékeny és szerepjátékhoz illő csomagszállítási szolgáltatást nyújtson.</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">▣</div><h3>Csomagkézbesítés</h3><p>Megrendelt csomagok eljuttatása a megadott célállomásra, egyeztetett feltételekkel.</p></article>
+      <article class="card"><div class="icon">⌖</div><h3>Rugalmas egyeztetés</h3><p>A szállítás részleteit és az átvétel helyét előre egyeztetjük.</p></article>
+      <article class="card"><div class="icon">◇</div><h3>Vállalati megoldások</h3><p>Visszatérő megbízások és nagyobb szállítási igények esetén egyedi egyeztetés.</p></article>
+    </div>
+  </div></section>
+
+  <section id="arak" class="band"><div class="wrap">
+    <div class="section-head"><div class="kicker">Átlátható feltételek</div><h2>Árlista</h2><p>A pontos díjakat a cégvezetés által jóváhagyott összegekkel töltsd ki. Addig nem jelenítünk meg kitalált árakat.</p></div>
+    <div class="grid">
+      <article class="card"><h3>Alap kézbesítés</h3><div class="price">Ár egyeztetés alatt</div><p>Normál csomagok szállítása.</p></article>
+      <article class="card"><h3>Sürgősségi kézbesítés</h3><div class="price">Ár egyeztetés alatt</div><p>Prioritásos megbízás, előzetes egyeztetéssel.</p></article>
+      <article class="card"><h3>Egyedi megbízás</h3><div class="price">Egyedi ajánlat</div><p>Nagyobb vagy rendszeres szállítási igényekhez.</p></article>
+    </div>
+  </div></section>
+
+  <section id="flotta"><div class="wrap">
+    <div class="section-head"><div class="kicker">Járműpark</div><h2>Úton a cél felé.</h2><p>A flotta bemutatója jelenleg szerkeszthető minta. Ide kerülhetnek a RyCorp. ténylegesen használt járművei.</p></div>
+    <div class="grid">
+      <article class="card fleet-card"><div class="icon">▰</div><h3>Kisteherautók</h3><p>Kisebb és közepes csomagok mindennapi kézbesítéséhez.</p><span class="tag">Flottaadat feltöltés alatt</span></article>
+      <article class="card fleet-card"><div class="icon">▰</div><h3>Teherjárművek</h3><p>Nagyobb mennyiségű áru és összetettebb megbízások szállításához.</p><span class="tag">Flottaadat feltöltés alatt</span></article>
+      <article class="card fleet-card"><div class="icon">⌁</div><h3>Speciális járművek</h3><p>A cég működéséhez és egyedi feladatokhoz igazítva.</p><span class="tag">Flottaadat feltöltés alatt</span></article>
+    </div>
+  </div></section>
+
+  <section id="karrier" class="band"><div class="wrap career">
+    <div><div class="kicker">Karrier a RyCorp.-nál</div><h2>Legyél a csapatunk tagja!</h2><p class="lead">Szeretnél futárként dolgozni a WestMTA világában? Várjuk a jelentkezésedet! A felvétel részleteit és feltételeit Discordon tudod egyeztetni.</p><a class="btn discord-link" href="#kapcsolat">Jelentkezés Discordon ↗</a></div>
+    <div class="career-box"><h3>Kit keresünk?</h3><ul><li>Megbízható, aktív játékosokat</li><li>Kulturált kommunikációt</li><li>Szabálykövető, igényes RP-t</li><li>Csapatmunkára való nyitottságot</li></ul><p class="small">A konkrét felvételi követelményeket a cégvezetés határozza meg.</p></div>
+  </div></section>
+
+  <section id="kapcsolat"><div class="wrap">
+    <div class="section-head"><div class="kicker">Lépj kapcsolatba</div><h2>Beszéljünk a szállításról!</h2><p>Kérdésed van, megbízást adnál vagy csatlakoznál? Keresd a RyCorp. csapatát Discordon.</p></div>
+    <a class="btn discord-link" href="#kapcsolat">Discord kapcsolat ↗</a>
+    <p class="notice">A Discord gomb jelenleg minta hivatkozás. A működéshez állítsd be a saját meghívólinket a fájl alján található beállításoknál.</p>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>RYCORP.</strong> <span>· WestMTA roleplay vállalkozás</span></div><div>Nem hivatalos WestMTA aloldal. Közösségi célú bemutatkozó oldal.</div><div>© <span id="year"></span> RyCorp.</div></div></footer>
+<script>
+  // SZERKESZD EZEKET AZ ADATOKAT A SAJÁT CÉGEDHEZ:
+  const DISCORD_INVITE = ""; // Példa: "https://discord.gg/sajatmeghivo"
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.querySelectorAll(".discord-link").forEach(link => {
+    if (DISCORD_INVITE) link.href = DISCORD_INVITE;
+    else link.addEventListener("click", event => {
+      event.preventDefault();
+      alert("A Discord meghívólink még nincs beállítva. Nyisd meg az index.html fájlt, és add meg a DISCORD_INVITE értékét.");
+    });
+  });
+</script>
+</body></html>
